@@ -1,0 +1,63 @@
+COMPILE.txt
+***********
+
+Este fichero contiene las instrucciones de compilación para los ejecutables, librerias y pruebas del proyecto de Hilo Musical IP.
+
+01) Compilar librería ftp
+
+	make -f Makefile.NetGem ftp
+	make -f Makefile.Yuxing ftp
+
+02) Compilar librería lcd
+
+	make -f Makefile.NetGem lcd
+	make -f Makefile.NetGem lcdmsg
+	make -f Makefile.Yuxing lcd
+	make -f Makefile.Yuxing lcdmsg
+
+03) Compilar ejecutable HiloIP
+
+	make -f Makefile.NetGem HiloIP
+	make -f Makefile.Yuxing HiloIP
+
+04) Compilar ejecutable chat
+
+	make -f Makefile.NetGem chat
+	make -f Makefile.Yuxing chat
+
+05) Compilar ejecutable watchdog
+
+	make -f Makefile.NetGem watchdog
+	make -f Makefile.Yuxing watchdog
+
+06) Compilar ficheros de prueba
+
+	make -f Makefile.NetGem tests
+	make -f Makefile.Yuxing tests
+
+
+07) También se puden compilar los programas de prueba uno a uno. Por ejemplo:
+
+	make -f Makefile.NetGem escribe
+	make -f Makefile.Yuxing escribe
+
+08) Limpiar todos los objetos, ejecutables y librerías generados en las compilaciones, para todas las arquitecturas.º
+
+	make -f Makefile.NetGem clean
+	make -f Makefile.Yuxing clean
+
+Cualquiera de ellos hace lo mismo, limpiar todo, independientemente de que haya sido generado con un desco o con otro.
+
+
+Se han definido en el usuario de desarrollo dos alias para facilitar estas operaciones de generación de código:
+
+	alias mng='make -f Makefile.NetGem'
+	alias myx='make -f Makefile.Yuxing'
+
+Así, podemos utilizar comandos como los siguientes:
+
+	mng clean
+	mng ftp
+	mng HiloIP
+	myx lcd
+	myx chat

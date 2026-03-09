@@ -1,0 +1,71 @@
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/pppoatm
+END
+atmres.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/pppoatm/atmres.h
+END
+pppoatm.c
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/pppoatm/pppoatm.c
+END
+ans.c
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/pppoatm/ans.c
+END
+atm.h
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/pppoatm/atm.h
+END
+copying
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/pppoatm/copying
+END
+text2atm.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/pppoatm/text2atm.c
+END
+text2qos.c
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/pppoatm/text2qos.c
+END
+Makefile.linux
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/pppoatm/Makefile.linux
+END
+atmsap.h
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/pppoatm/atmsap.h
+END
+misc.c
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/pppoatm/misc.c
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/pppoatm/Makefile
+END

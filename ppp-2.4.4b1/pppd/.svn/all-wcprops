@@ -1,0 +1,371 @@
+K 25
+svn:wc:ra_dav:version-url
+V 44
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd
+END
+chap-md5.c
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/chap-md5.c
+END
+ipcp.h
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/ipcp.h
+END
+utils.c
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/utils.c
+END
+sha1.h
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/sha1.h
+END
+chap-md5.h
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/chap-md5.h
+END
+upap.c
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/upap.c
+END
+multilink.c
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/multilink.c
+END
+pppd.h
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/pppd.h
+END
+tdb.c
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/tdb.c
+END
+chap_ms.c
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/chap_ms.c
+END
+upap.h
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/upap.h
+END
+sys-linux.c
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/sys-linux.c
+END
+tdb.h
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/tdb.h
+END
+chap_ms.h
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/chap_ms.h
+END
+magic.c
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/magic.c
+END
+pppcrypt.c
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/pppcrypt.c
+END
+spinlock.c
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/spinlock.c
+END
+ipxcp.c
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/ipxcp.c
+END
+md4.c
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/md4.c
+END
+magic.h
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/magic.h
+END
+md5.c
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/md5.c
+END
+pppcrypt.h
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/pppcrypt.h
+END
+spinlock.h
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/spinlock.h
+END
+ipxcp.h
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/ipxcp.h
+END
+demand.c
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/demand.c
+END
+pppd.8
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/pppd.8
+END
+md4.h
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/md4.h
+END
+md5.h
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/md5.h
+END
+ppp.pam
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/ppp.pam
+END
+eui64.c
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/eui64.c
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/Makefile
+END
+eui64.h
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/eui64.h
+END
+auth.c
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/auth.c
+END
+chap-new.c
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/chap-new.c
+END
+srp-entry.c
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/srp-entry.c
+END
+ccp.c
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/ccp.c
+END
+eap.c
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/eap.c
+END
+ipv6cp.c
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/ipv6cp.c
+END
+ecp.c
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/ecp.c
+END
+cbcp.c
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/cbcp.c
+END
+chap-new.h
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/chap-new.h
+END
+eap.h
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/eap.h
+END
+Makefile.sol2
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/Makefile.sol2
+END
+ccp.h
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/ccp.h
+END
+ipv6cp.h
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/ipv6cp.h
+END
+ecp.h
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/ecp.h
+END
+cbcp.h
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/cbcp.h
+END
+lcp.c
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/lcp.c
+END
+tty.c
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/tty.c
+END
+lcp.h
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/lcp.h
+END
+main.c
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/main.c
+END
+fsm.c
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/fsm.c
+END
+pathnames.h
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/pathnames.h
+END
+srp-entry.8
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/srp-entry.8
+END
+sys-solaris.c
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/sys-solaris.c
+END
+fsm.h
+K 25
+svn:wc:ra_dav:version-url
+V 50
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/fsm.h
+END
+Makefile.linux
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/Makefile.linux
+END
+ipcp.c
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/ipcp.c
+END
+options.c
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/options.c
+END
+patchlevel.h
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/patchlevel.h
+END
+sha1.c
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/sha1.c
+END

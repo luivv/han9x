@@ -1,0 +1,177 @@
+###################################################################
+#Definiciones para NETGEM
+###################################################################
+
+#---Variables
+PATH=/opt/PowerPC/usr/local/tools/powerpc-linux/bin/:/opt/PowerPC/usr/local/tools/lib/gcc-lib/powerpc-linux/2.95.3/:/bin:/sbin:/usr/bin:/usr/local/bin:/usr/sbin
+CC=/opt/PowerPC
+DEBUG=-g
+PROYECTO=HiloIP
+
+#---Ejecutables
+GCC_DIR=$(CC)/usr/local/tools
+GCC=$(GCC_DIR)/powerpc-linux/bin/gcc
+STRIP=$(GCC_DIR)/powerpc-linux/bin/strip
+AR=$(GCC_DIR)/powerpc-linux/bin/ar
+
+#---Directorios
+GCC_LIBS_DIR=$(GCC_DIR)/lib/gcc-lib/powerpc-linux/2.95.3
+LIBS_DIR=$(CC)/lib
+GCC_INCLUDE_DIR=$(GCC_LIBS_DIR)/include
+INCLUDE_DIR=$(CC)/include
+
+#---Objetos externos
+CRT1=$(LIBS_DIR)/crt1.o
+CRTI=$(LIBS_DIR)/crti.o
+CRTN=$(LIBS_DIR)/crtn.o
+CRTBEGIN=$(GCC_LIBS_DIR)/crtbegin.o
+CRTEND=$(GCC_LIBS_DIR)/crtend.o
+
+
+
+###################################################################
+#Definicion de directorios del software desarrollado
+###################################################################
+TEST=./test
+MADDIR=./libMAD
+FTPDIR=./libFTP
+LCDDIR=./libLCD
+
+
+OBJS= $(MADDIR)/bit.o $(MADDIR)/fixed.o $(MADDIR)/huffman.o $(MADDIR)/layer3.o $(MADDIR)/synth.o \
+	$(MADDIR)/version.o $(MADDIR)/decoder.o $(MADDIR)/frame.o $(MADDIR)/layer12.o $(MADDIR)/stream.o \
+	$(MADDIR)/timer.o HiloIP.o Lista.o Internacionalizacion.o ppp.o Lista-Estatica.o horas.o id3parser.o encriptacion.o tratamientos.o \
+	MADcom.o publicidad.o MADmus.o AudioCom.o MADpub.o udp.o mixer.o parserConfig.o listaReproduccion.o ftp.o logs.o listenerControl.o pppTimer.o \
+	ethernet.o canal.o
+
+DEFINES= -funroll-all-loops -finline-functions -ffast-math 
+DEFINES+= -fomit-frame-pointer
+DEFINES+= -DHAVE_CONFIG_H -DFPM_PPC -DNETGEM
+
+###################################################################
+#Ejecutables del PROYECTO
+###################################################################
+
+#-------------------------------------------------------------------------------
+#Ejecutable HILOIP
+
+#---Dependencias de los ficheros objeto
+%.o: bit.h    decoder.h  frame.h   huffman.h  layer3.h  stream.h  timer.h \
+     config.h  fixed.h    global.h  layer12.h  mad.h     synth.h   version.h HiloIP.h Lista.h \
+     Internacionalizacion.h ppp.h Lista-Estatica.h horas.h id3parser.o encriptacion.o tratamientos.o \
+     MADcom.o MADmus.o AudioCom.o mixer.o parserConfig.o listaReproduccion.o ftp.o MADpub.o logs.o listenerControl.o pppTimer.o
+
+
+#---Compilacion
+%.o: %.c
+	$(GCC) -c -nostdinc -O2 -fexpensive-optimizations -ffast-math -mbig -mmultiple -mstring -mupdate  -mregnames -mcall-linux -mprototype -mnew-mnemonics -mcpu=405 -msoft-float -mno-fused-madd -Wall $(DEBUG) -I$(INCLUDE_DIR) -pipe -I$(GCC_INCLUDE_DIR)  -Wno-shadow $(DEFINES) -DTINYLIBC -o $@ $<
+
+
+#---Linkado
+HiloIP:		ftp lcd lcdmsg CCHiloIP
+		@echo "Despues de las dependencias de HiloIP"
+
+CCHiloIP: $(OBJS)
+	$(GCC) -o $(PROYECTO) -mcpu=405 -msoft-float $(DEBUG) -nostdlib $(CRT1) $(CRTI) $(CRTBEGIN) -L$(LIBS_DIR) -Wl,-rpath-link $(LIBS_DIR) $^ $(FTPDIR)/libftp.a $(LCDDIR)/liblcd.a $(LCDDIR)/liblcdmsg.a -lpthread -ltinyc -lgcc $(CRTEND) $(CRTN)
+	$(STRIP) $(PROYECTO)
+
+
+#-------------------------------------------------------------------------------
+
+
+#---Ejecutable CHAT
+chat:		chat.c
+	$(GCC) -o $@ -mcpu=405 -msoft-float $(DEBUG) -I$(INCLUDE_DIR) -I$(GCC_INCLUDE_DIR) -nostdlib $(CRT1) $(CRTI) $(CRTBEGIN) -L$(LIBS_DIR) -Wl,-rpath-link $(LIBS_DIR) $^ -ltinyc -lgcc $(CRTEND) $(CRTN)
+	$(STRIP) $@
+
+#---Ejecutable WATCHDOG
+watchdog:	watchdog.c
+	$(GCC) -o $@ -mcpu=405 -msoft-float $(DEBUG) -I$(INCLUDE_DIR) -I$(GCC_INCLUDE_DIR) -nostdlib $(CRT1) $(CRTI) $(CRTBEGIN) -L$(LIBS_DIR) -Wl,-rpath-link $(LIBS_DIR) $^ -ltinyc -lgcc $(CRTEND) $(CRTN)
+	$(STRIP) $@
+
+
+
+
+###################################################################
+#Ejecutables para PRUEBAS
+###################################################################
+tests:	hilos escribe ficheros TestModem hello mytest
+
+hilos:		$(TEST)/hilos.c
+		$(GCC) -o $@ -mcpu=405 -msoft-float $(DEBUG) -I$(INCLUDE_DIR) -I$(GCC_INCLUDE_DIR) -nostdlib $(CRT1) $(CRTI) $(CRTBEGIN) -L$(LIBS_DIR) -Wl,-rpath-link $(LIBS_DIR) $^ -lpthread -ltinyc -lgcc $(CRTEND) $(CRTN)
+		$(STRIP) $@
+		mv $@ $(TEST)
+
+escribe:	$(TEST)/escribe.c
+		$(GCC) -o $@ -mcpu=405 -msoft-float $(DEBUG) -I$(INCLUDE_DIR) -I$(GCC_INCLUDE_DIR) -nostdlib $(CRT1) $(CRTI) $(CRTBEGIN) -L$(LIBS_DIR) -Wl,-rpath-link $(LIBS_DIR) $^ -ltinyc -lgcc $(CRTEND) $(CRTN)
+		$(STRIP) $@
+		mv $@ $(TEST)
+
+ficheros:       $(TEST)/ficheros.c
+		$(GCC) -o $@ -mcpu=405 -msoft-float $(DEBUG) -I$(INCLUDE_DIR) -I$(GCC_INCLUDE_DIR) -nostdlib $(CRT1) $(CRTI) $(CRTBEGIN) -L$(LIBS_DIR) -Wl,-rpath-link $(LIBS_DIR) $^ -ltinyc -lgcc $(CRTEND) $(CRTN)
+		$(STRIP) $@
+		mv $@ $(TEST)
+
+TestModem:	ftp $(TEST)/TestModem.c
+		$(GCC) -o $@ -mcpu=405 -msoft-float $(DEBUG) -I$(INCLUDE_DIR) -I$(GCC_INCLUDE_DIR) -nostdlib $(CRT1) $(CRTI) $(CRTBEGIN) -L$(LIBS_DIR) -Wl,-rpath-link $(LIBS_DIR) $(TEST)/TestModem.c $(FTPDIR)/libftp.a -lpthread -ltinyc -lgcc $(CRTEND) $(CRTN)
+		$(STRIP) $@
+		mv $@ $(TEST)
+
+hello:		$(TEST)/hello.c
+		$(GCC) -o $@ -mcpu=405 -msoft-float $(DEBUG) -I$(INCLUDE_DIR) -I$(GCC_INCLUDE_DIR) -nostdlib $(CRT1) $(CRTI) $(CRTBEGIN) -L$(LIBS_DIR) -Wl,-rpath-link $(LIBS_DIR) $^ -ltinyc -lgcc $(CRTEND) $(CRTN)
+		$(STRIP) $@
+		mv $@ $(TEST)
+
+mytest:		$(LCDDIR)/mytest.c
+		$(GCC) -o $@ -mcpu=405 -msoft-float $(DEBUG) -I$(INCLUDE_DIR) -I$(GCC_INCLUDE_DIR) -nostdlib $(CRT1) $(CRTI) $(CRTBEGIN) -L$(LIBS_DIR) -Wl,-rpath-link $(LIBS_DIR) $(LCDDIR)/liblcd.a $(LCDDIR)/liblcdmsg.a $^ -ltinyc -lgcc $(CRTEND) $(CRTN)
+		$(STRIP) $@
+		mv $@ $(TEST)
+
+pppTimer:	pppTimer.c
+		$(GCC) -o $@ -mips32 -msoft-float $(DEBUG) -I$(INCLUDE_DIR) -I$(GCC_INCLUDE_DIR) -nostdlib $(CRT1) $(CRTI) $(CRTBEGIN) -L$(LIBS_DIR) -Wl,-rpath-link $^ -lgcc $(CRTEND) $(CRTN)
+		$(STRIP) $@
+		mv $@ $(TEST)
+
+
+###################################################################
+#Librerias
+###################################################################
+ftp:		$(FTPDIR)/ftplib.c $(FTPDIR)/ftplib.h
+		$(GCC) -c -Wall -msoft-float -nostdlib -nostdinc -pipe -O2 -mcpu=405 -mbig $(DEBUG) -fPIC -D_REENTRANT -I$(INCLUDE_DIR) -I$(GCC_INCLUDE_DIR) $(FTPDIR)/ftplib.c
+		mv ftplib.o $(FTPDIR)
+		$(AR) -rcs libftp.a $(FTPDIR)/ftplib.o
+		mv libftp.a $(FTPDIR)
+
+lcd:		$(LCDDIR)/liblcd.c $(LCDDIR)/liblcd.h
+		$(GCC) -c -Wall -msoft-float -nostdlib -nostdinc -pipe -O2 -mcpu=405 -mbig $(DEBUG) -D NETGEM -I$(INCLUDE_DIR) -I$(GCC_INCLUDE_DIR) -I$(INCLUDE_DIR)/linux $(LCDDIR)/liblcd.c
+		mv liblcd.o $(LCDDIR)
+		$(AR) -rcs liblcd.a $(LCDDIR)/liblcd.o
+		mv liblcd.a $(LCDDIR)
+
+lcdmsg:		$(LCDDIR)/liblcdmsg.c $(LCDDIR)/liblcdmsg.h
+		$(GCC) -c -Wall -msoft-float -nostdlib -nostdinc -pipe -O2 -mcpu=405 -mbig $(DEBUG) -D NETGEM -I$(INCLUDE_DIR) -I$(GCC_INCLUDE_DIR) -I$(INCLUDE_DIR)/linux $(LCDDIR)/liblcdmsg.c
+		mv liblcdmsg.o $(LCDDIR)
+		$(AR) -rcs liblcdmsg.a $(LCDDIR)/liblcdmsg.o
+		mv liblcdmsg.a $(LCDDIR)
+
+
+###################################################################
+#Tareas de limpieza de los ficheros
+###################################################################
+clean:
+	-rm -f *.o HiloIP *~ 
+	-rm -f watchdog
+	-rm -f chat
+	-rm -f $(MADDIR)/*.o
+	-rm -f $(TEST)/hilos
+	-rm -f $(TEST)/escribe
+	-rm -f $(TEST)/ficheros
+	-rm -f $(TEST)/TestModem
+	-rm -f $(TEST)/hello
+	-rm -f $(TEST)/mytest
+	-rm -f $(FTPDIR)/ftplib.o
+	-rm -f $(FTPDIR)/libftp.a
+	-rm -f $(LCDDIR)/liblcd.o
+	-rm -f $(LCDDIR)/liblcdmsg.a
+	-rm -f $(LCDDIR)/liblcdmsg.o
+	-rm -f $(LCDDIR)/liblcd.a

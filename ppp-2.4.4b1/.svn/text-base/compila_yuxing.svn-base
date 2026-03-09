@@ -1,0 +1,5 @@
+#!/bin/sh
+
+make clean
+make CC=mipsel-linux-gcc
+cp pppd/pppd ../pppdYuxing

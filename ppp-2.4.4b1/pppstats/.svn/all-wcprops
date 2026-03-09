@@ -1,0 +1,35 @@
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppstats
+END
+pppstats.c
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppstats/pppstats.c
+END
+pppstats.8
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppstats/pppstats.8
+END
+Makefile.linux
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppstats/Makefile.linux
+END
+Makefile.sol2
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppstats/Makefile.sol2
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppstats/Makefile
+END

@@ -1,0 +1,59 @@
+K 25
+svn:wc:ra_dav:version-url
+V 34
+/svn/!svn/ver/22/trunk/5.99/libLCD
+END
+liblcd.h
+K 25
+svn:wc:ra_dav:version-url
+V 43
+/svn/!svn/ver/22/trunk/5.99/libLCD/liblcd.h
+END
+ftplib.c
+K 25
+svn:wc:ra_dav:version-url
+V 43
+/svn/!svn/ver/22/trunk/5.99/libLCD/ftplib.c
+END
+liblcdmsg.c
+K 25
+svn:wc:ra_dav:version-url
+V 46
+/svn/!svn/ver/22/trunk/5.99/libLCD/liblcdmsg.c
+END
+.liblcd.h.swn
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/22/trunk/5.99/libLCD/.liblcd.h.swn
+END
+.liblcd.h.swo
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/22/trunk/5.99/libLCD/.liblcd.h.swo
+END
+liblcdcopia.c
+K 25
+svn:wc:ra_dav:version-url
+V 48
+/svn/!svn/ver/22/trunk/5.99/libLCD/liblcdcopia.c
+END
+liblcdmsg.h
+K 25
+svn:wc:ra_dav:version-url
+V 46
+/svn/!svn/ver/22/trunk/5.99/libLCD/liblcdmsg.h
+END
+mytest.c
+K 25
+svn:wc:ra_dav:version-url
+V 43
+/svn/!svn/ver/22/trunk/5.99/libLCD/mytest.c
+END
+liblcd.c
+K 25
+svn:wc:ra_dav:version-url
+V 43
+/svn/!svn/ver/22/trunk/5.99/libLCD/liblcd.c
+END

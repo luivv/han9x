@@ -1,0 +1,88 @@
+###################################################################
+#Definiciones para Yuxing
+###################################################################
+
+#---Variables
+DEBUG=-g
+PROYECTO=HiloIP
+CC=/opt/toolchains/uclibc-crosstools_linux-2.4.25_gcc-3.3.5_uclibc-20050308-20050502
+
+#---Ejecutables
+GCC_DIR=$(CC)
+GCC=$(GCC_DIR)/bin/mipsel-linux-gcc
+#GCC=mipsel-linux-gcc
+STRIP=$(GCC_DIR)/bin/mipsel-linux-strip
+AR=$(GCC_DIR)/bin/mipsel-linux-ar
+
+#---Directorios
+GCC_LIBS_DIR=$(GCC_DIR)/lib/gcc-lib/mipsel-linux/3.3.5
+LIBS_DIR=$(CC)/mipsel-linux/lib
+GCC_INCLUDE_DIR=$(GCC_LIBS_DIR)/include
+INCLUDE_DIR=$(CC)/mipsel-linux/include
+
+#---SDK Yuxing
+YUXING_SDK=/opt/yuxing-sdk/1.2.166
+YUXING_INCLUDE=-I$(YUXING_SDK)/include
+YUXING_LDFLAGS=-L$(YUXING_SDK)/rootfs/home/yx5981/lib/ -L$(YUXING_SDK)/rootfs/lib/ -L$(YUXING_SDK)/rootfs/usr/lib/ -L$(YUXING_SDK)/libs/
+YUXING_LIBS=-lm -ldl -lpthread -lyware -lz
+
+LIBFTP=../libFTP/ftplib.o
+
+#---Objetos externos
+CRT1=$(LIBS_DIR)/crt1.o
+CRTI=$(LIBS_DIR)/crti.o
+CRTN=$(LIBS_DIR)/crtn.o
+CRTBEGIN=$(GCC_LIBS_DIR)/crtbegin.o
+CRTEND=$(GCC_LIBS_DIR)/crtend.o
+
+
+
+OBJS=  HiloIP.o Lista.o Internacionalizacion.o ppp.o Lista-Estatica.o \
+	MADcom.o horas.o id3parser.o encriptacion.o tratamientos.o publicidad.o MADmus.o \
+	AudioCom.o MADpub.o udp.o mixer.o parserConfig.o ftp.o listaReproduccion.o logs.o
+
+CFLAGS= -O0 -g -DYUXING -DHAVE_MMAP -mips32 -I. -I$(INCLUDE_DIR) -I$(GCC_INCLUDE_DIR) -Wall
+
+#---Compilacion
+%.o: %.c
+	$(GCC) -c $(CFLAGS) -I$(INCLUDE_DIR) -I$(GCC_INCLUDE_DIR) $(YUXING_INCLUDE) -o $@ $<
+
+
+all: lcd dhcp mutex memory2 hora TestModem
+
+lcd: lcd.o
+	$(GCC) -o $@ $(CFLAGS) $(YUXING_LDFLAGS)  $^  $(YUXING_LIBS)
+
+
+dhcp: dhcp.o
+	$(GCC) -o $@ $(CFLAGS) $(YUXING_LDFLAGS) $^ $(YUXING_LIBS)
+
+mutex: mutex.o
+	$(GCC) -o $@ $(CFLAGS) $(YUXING_LDFLAGS) $^ $(YUXING_LIBS)
+
+memory2: memory2.o
+	$(GCC) -o $@ $(CFLAGS) $(YUXING_LDFLAGS) $^ $(YUXING_LIBS)
+
+hora: hora.o
+	 $(GCC) -o $@ $(CFLAGS) $(YUXING_LDFLAGS) $^ $(YUXING_LIBS)
+
+modem: modem.o
+	$(GCC) -o $@ $(CFLAGS) $(YUXING_LDFLAGS) $^ -lppp $(YUXING_LIBS)
+
+TestModem: TestModem.o
+	$(GCC) -o $@ $(CFLAGS) $(LIBFTP) $(YUXING_LDFLAGS) $^ $(YUXING_LIBS)
+
+mascara: mascara.o
+	$(GCC) -o $@ $(CFLAGS) $(YUXING_LDFLAGS) $^
+
+mp3: mp3.o
+	$(GCC) -o $@ $(CFLAGS) $(YUXING_LDFLAGS) $^ -ldummyplay -lintl -lmad -lid3tag -lz -lm -lpthread -lyware $(YUXING_LIBS)
+
+
+
+
+###################################################################
+#Tareas de limpieza de los ficheros
+###################################################################
+clean:
+	-rm -f *.o

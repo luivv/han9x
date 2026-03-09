@@ -1,0 +1,35 @@
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/contrib/pppgetpass
+END
+pppgetpass.sh
+K 25
+svn:wc:ra_dav:version-url
+V 72
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/contrib/pppgetpass/pppgetpass.sh
+END
+pppgetpass.vt.c
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/contrib/pppgetpass/pppgetpass.vt.c
+END
+Makefile.linux
+K 25
+svn:wc:ra_dav:version-url
+V 73
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/contrib/pppgetpass/Makefile.linux
+END
+pppgetpass.gtk.c
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/contrib/pppgetpass/pppgetpass.gtk.c
+END
+pppgetpass.8
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/contrib/pppgetpass/pppgetpass.8
+END

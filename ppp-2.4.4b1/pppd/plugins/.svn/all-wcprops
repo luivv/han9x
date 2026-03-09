@@ -1,0 +1,47 @@
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins
+END
+minconn.c
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/minconn.c
+END
+passprompt.c
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/passprompt.c
+END
+Makefile.linux
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/Makefile.linux
+END
+Makefile.sol2
+K 25
+svn:wc:ra_dav:version-url
+V 66
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/Makefile.sol2
+END
+winbind.c
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/winbind.c
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/Makefile
+END
+passwordfd.c
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/passwordfd.c
+END

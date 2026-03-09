@@ -1,0 +1,181 @@
+###################################################################
+#Definiciones para Yuxing
+###################################################################
+
+#---Variables
+DEBUG=-g
+PROYECTO=HiloIP
+CC=/opt/toolchains/uclibc-crosstools_linux-2.4.25_gcc-3.3.5_uclibc-20050308-20050502
+
+#---Ejecutables
+GCC_DIR=$(CC)
+GCC=$(GCC_DIR)/bin/mipsel-linux-gcc
+#GCC=mipsel-linux-gcc
+STRIP=$(GCC_DIR)/bin/mipsel-linux-strip
+AR=$(GCC_DIR)/bin/mipsel-linux-ar
+
+#---Directorios
+GCC_LIBS_DIR=$(GCC_DIR)/lib/gcc-lib/mipsel-linux/3.3.5
+LIBS_DIR=$(CC)/mipsel-linux/lib
+GCC_INCLUDE_DIR=$(GCC_LIBS_DIR)/include
+INCLUDE_DIR=$(CC)/mipsel-linux/include
+
+#---SDK Yuxing
+#dvmc: Cambio a la última versión para probar ahorro de energía en disco duro
+#YUXING_SDK=/opt/yuxing-sdk/1.0.114
+#YUXING_SDK=/opt/yuxing-sdk/1.4.191
+YUXING_SDK=/opt/yuxing-sdk/1.9.297
+YUXING_INCLUDE=-I$(YUXING_SDK)/include
+YUXING_LDFLAGS=-L$(YUXING_SDK)/rootfs/home/yx5981/lib/ -L$(YUXING_SDK)/rootfs/lib/ -L$(YUXING_SDK)/rootfs/usr/lib/ -L$(YUXING_SDK)/libs/
+YUXING_LIBS=-lm -ldl -lpthread -lyware -lz -ldummyplay -lmad -lintl
+
+#---Objetos externos
+CRT1=$(LIBS_DIR)/crt1.o
+CRTI=$(LIBS_DIR)/crti.o
+CRTN=$(LIBS_DIR)/crtn.o
+CRTBEGIN=$(GCC_LIBS_DIR)/crtbegin.o
+CRTEND=$(GCC_LIBS_DIR)/crtend.o
+
+
+###################################################################
+#Definicion de directorios del software desarrollado
+###################################################################
+TEST=./test
+MADDIR=./libMAD
+FTPDIR=./libFTP
+LCDDIR=./libLCD
+
+
+OBJS=  HiloIP.o Lista.o Internacionalizacion.o ppp.o Lista-Estatica.o boot.o check.o common.o fat.o file.o io.o lfn.o dosfsck.o \
+	MADcom.o horas.o id3parser.o encriptacion.o tratamientos.o publicidad.o MADmus.o \
+	AudioCom.o MADpub.o udp.o mixer.o parserConfig.o ftp.o listaReproduccion.o logs.o \
+	listenerControl.o pppTimer.o ethernet.o canal.o
+
+CFLAGS= -O0 -g -DYUXING -mips32 -I. -I$(INCLUDE_DIR) -I$(GCC_INCLUDE_DIR) -Wall
+
+###################################################################
+#Ejecutables del PROYECTO
+###################################################################
+
+#-------------------------------------------------------------------------------
+#Ejecutable HILOIP
+
+#---Dependencias de los ficheros objeto
+%.o: bit.h    decoder.h  frame.h   huffman.h  layer3.h  stream.h  timer.h \
+     config.h  fixed.h    global.h  layer12.h  mad.h     synth.h   version.h HiloIP.h Lista.h \
+     Internacionalizacion.h ppp.h Lista-Estatica.h MADcom.h listenerControl.h pppTimer.o
+
+
+#---Compilacion
+%.o: %.c
+	$(GCC) -c $(CFLAGS) -I$(INCLUDE_DIR) -I$(GCC_INCLUDE_DIR) $(YUXING_INCLUDE) -o $@ $<
+
+
+#---Linkado
+HiloIP:		ftp lcd lcdmsg CCHiloIP
+		@echo "Despues de las dependencias de HiloIP"
+
+CCHiloIP: $(OBJS)
+	$(GCC) -o $(PROYECTO) $(CFLAGS) $(YUXING_LDFLAGS)  $^ $(FTPDIR)/libftp.a $(LCDDIR)/liblcd.a $(YUXING_SDK)/libs/libmad.a $(LCDDIR)/liblcdmsg.a $(YUXING_LIBS)
+	$(STRIP) $(PROYECTO)
+
+
+#-------------------------------------------------------------------------------
+
+
+#---Ejecutable CHAT
+chat:		chat.c
+	$(GCC) -o $@ -mips32 -msoft-float $(DEBUG) $(CFLAGS) -I. -I$(INCLUDE_DIR) -I$(GCC_INCLUDE_DIR) -nostdlib $(CRT1) $(CRTI) $(CRTBEGIN) -L. -L$(LIBS_DIR) -Wl,-rpath-link $(LIBS_DIR) $^ -lgcc -lm -ldl $(CRTEND) $(CRTN)
+	$(STRIP) $@
+
+#---Ejecutable WATCHDOG
+watchdog:	watchdog.c
+	$(GCC) -o $@ -mips32 -msoft-float $(DEBUG) -I$(INCLUDE_DIR) -I. -I$(GCC_INCLUDE_DIR) -nostdlib $(CRT1) $(CRTI) $(CRTBEGIN) -L. -L$(LIBS_DIR) -Wl,-rpath-link $(LIBS_DIR) $^ -lgcc -lm -ldl $(CRTEND) $(CRTN)
+	$(STRIP) $@
+
+
+
+
+###################################################################
+#Ejecutables para PRUEBAS
+###################################################################
+tests:	hilos escribe ficheros TestModem hello mytest
+
+hilos:		$(TEST)/hilos.c
+		$(GCC) -o $@ -mips32 -msoft-float $(DEBUG) -I. -I$(INCLUDE_DIR) -I$(GCC_INCLUDE_DIR) -nostdlib $(CRT1) $(CRTI) $(CRTBEGIN) -L. -L$(LIBS_DIR) -Wl,-rpath-link $(LIBS_DIR) $^ -lpthread -lgcc -lm -ldl $(CRTEND) $(CRTN)
+		$(STRIP) $@
+		mv $@ $(TEST)
+
+escribe:	$(TEST)/escribe.c
+		$(GCC) -o $@ -mips32 -msoft-float $(DEBUG) -I. -I$(INCLUDE_DIR) -I$(GCC_INCLUDE_DIR) -nostdlib $(CRT1) $(CRTI) $(CRTBEGIN) -L. -L$(LIBS_DIR) -Wl,-rpath-link $(LIBS_DIR) $^ -lpthread -lgcc -lm -ldl $(CRTEND) $(CRTN)
+		$(STRIP) $@
+		mv $@ $(TEST)
+
+ficheros:       $(TEST)/ficheros.c
+		$(GCC) -o $@ -mips32 -msoft-float $(DEBUG) -I. -I$(INCLUDE_DIR) -I$(GCC_INCLUDE_DIR) -nostdlib $(CRT1) $(CRTI) $(CRTBEGIN) -L. -L$(LIBS_DIR) -Wl,-rpath-link $(LIBS_DIR) $^ -lpthread -lgcc -lm -ldl $(CRTEND) $(CRTN)
+		$(STRIP) $@
+		mv $@ $(TEST)
+
+TestModem:	ftp $(TEST)/TestModem.c
+		$(GCC) -o $@ -mips32 -msoft-float $(DEBUG) -I. -I$(INCLUDE_DIR) -I$(GCC_INCLUDE_DIR) -nostdlib $(CRT1) $(CRTI) $(CRTBEGIN) -L. -L$(LIBS_DIR) -Wl,-rpath-link $(LIBS_DIR) $(TEST)/TestModem.c $(FTPDIR)/libftp.a -lpthread -lgcc -lm -ldl $(CRTEND) $(CRTN)
+		$(STRIP) $@
+		mv $@ $(TEST)
+
+hello:		$(TEST)/hello.c
+		$(GCC) -o $@ -mips32 -msoft-float $(DEBUG) -I. -I$(INCLUDE_DIR) -I$(GCC_INCLUDE_DIR) -nostdlib $(CRT1) $(CRTI) $(CRTBEGIN) -L. -L$(LIBS_DIR) -Wl,-rpath-link $(LIBS_DIR) $^ -lgcc -lm -ldl $(CRTEND) $(CRTN)
+		$(STRIP) $@
+		mv $@ $(TEST)
+
+mytest:		$(LCDDIR)/mytest.c
+		$(GCC) -o $@ -mips32 -msoft-float $(DEBUG) -I$(INCLUDE_DIR) -I$(GCC_INCLUDE_DIR) -nostdlib $(CRT1) $(CRTI) $(CRTBEGIN) -L$(LIBS_DIR) -Wl,-rpath-link $(LIBS_DIR) $(LCDDIR)/liblcd.a $(LCDDIR)/liblcdmsg.a $^ -ltinyc -lgcc $(CRTEND) $(CRTN)
+		$(STRIP) $@
+		mv $@ $(TEST)
+
+pppTimer:	pppTimer.c
+		$(GCC) -o $@ -mips32 -msoft-float $(DEBUG) -I$(INCLUDE_DIR) -I$(GCC_INCLUDE_DIR) -nostdlib $(CRT1) $(CRTI) $(CRTBEGIN) -L$(LIBS_DIR) -Wl,-rpath-link $^ -lgcc $(CRTEND) $(CRTN)
+		$(STRIP) $@
+		mv $@ $(TEST)
+
+
+###################################################################
+#Librerias
+###################################################################
+ftp:		$(FTPDIR)/ftplib.c $(FTPDIR)/ftplib.h
+		$(GCC) -c $(CFLAGS) $(FTPDIR)/ftplib.c
+		mv ftplib.o $(FTPDIR)
+		$(AR) -rcs libftp.a $(FTPDIR)/ftplib.o
+		mv libftp.a $(FTPDIR)
+
+lcd:		$(LCDDIR)/liblcd.c $(LCDDIR)/liblcd.h
+		$(GCC) -c $(CFLAGS) $(YUXING_INCLUDE) $(LCDDIR)/liblcd.c
+		mv liblcd.o $(LCDDIR)
+		$(AR) -rcs liblcd.a $(LCDDIR)/liblcd.o
+		mv liblcd.a $(LCDDIR)
+
+lcdmsg:		$(LCDDIR)/liblcdmsg.c $(LCDDIR)/liblcdmsg.h
+		$(GCC) -c $(CFLAGS) $(YUXING_INCLUDE) $(LCDDIR)/liblcdmsg.c
+		mv liblcdmsg.o $(LCDDIR)
+		$(AR) -rcs liblcdmsg.a $(LCDDIR)/liblcdmsg.o
+		mv liblcdmsg.a $(LCDDIR)
+
+
+###################################################################
+#Tareas de limpieza de los ficheros
+###################################################################
+clean:
+	-rm -f *.o HiloIP *~ 
+	-rm -f watchdog
+	-rm -f chat
+	-rm -f $(MADDIR)/*.o
+	-rm -f $(TEST)/hilos
+	-rm -f $(TEST)/escribe
+	-rm -f $(TEST)/ficheros
+	-rm -f $(TEST)/TestModem
+	-rm -f $(TEST)/hello
+	-rm -f $(TEST)/mytest
+	-rm -f $(FTPDIR)/ftplib.o
+	-rm -f $(FTPDIR)/libftp.a
+	-rm -f $(LCDDIR)/liblcd.o
+	-rm -f $(LCDDIR)/liblcdmsg.a
+	-rm -f $(LCDDIR)/liblcdmsg.o
+	-rm -f $(LCDDIR)/liblcd.a

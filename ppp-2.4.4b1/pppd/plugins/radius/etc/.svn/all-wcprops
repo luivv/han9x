@@ -1,0 +1,71 @@
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/radius/etc
+END
+radiusclient.conf.in
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/radius/etc/radiusclient.conf.in
+END
+dictionary.ascend
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/radius/etc/dictionary.ascend
+END
+realms
+K 25
+svn:wc:ra_dav:version-url
+V 70
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/radius/etc/realms
+END
+dictionary.merit
+K 25
+svn:wc:ra_dav:version-url
+V 80
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/radius/etc/dictionary.merit
+END
+dictionary
+K 25
+svn:wc:ra_dav:version-url
+V 74
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/radius/etc/dictionary
+END
+dictionary.compat
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/radius/etc/dictionary.compat
+END
+issue
+K 25
+svn:wc:ra_dav:version-url
+V 69
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/radius/etc/issue
+END
+dictionary.microsoft
+K 25
+svn:wc:ra_dav:version-url
+V 84
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/radius/etc/dictionary.microsoft
+END
+port-id-map
+K 25
+svn:wc:ra_dav:version-url
+V 75
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/radius/etc/port-id-map
+END
+servers
+K 25
+svn:wc:ra_dav:version-url
+V 71
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/radius/etc/servers
+END
+radiusclient.conf
+K 25
+svn:wc:ra_dav:version-url
+V 81
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppd/plugins/radius/etc/radiusclient.conf
+END

@@ -1,0 +1,65 @@
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppdump
+END
+ppp-comp.h
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppdump/ppp-comp.h
+END
+zlib.c
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppdump/zlib.c
+END
+bsd-comp.c
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppdump/bsd-comp.c
+END
+deflate.c
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppdump/deflate.c
+END
+pppdump.c
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppdump/pppdump.c
+END
+zlib.h
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppdump/zlib.h
+END
+Makefile.linux
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppdump/Makefile.linux
+END
+Makefile.sol2
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppdump/Makefile.sol2
+END
+pppdump.8
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppdump/pppdump.8
+END
+Makefile
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/pppdump/Makefile
+END

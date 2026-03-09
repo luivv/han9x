@@ -1,0 +1,117 @@
+ChangeLog.txt
+=============
+
+Este fichero mantiene un histórico de las versiones desarrolladas en el proyecto de Hilo Musical IP.
+
+Versión		Fecha		Descripción
+*******		*****		**************************************************
+  3.9a		25-06-2007	Última versión disponible a partir del equipo de desarrollo
+				anterior. Enviada por Javier Chico.
+
+  4.0-rc001	23-10-2007	Compilacion para Netgem realizada correctamente.
+
+  4.0-rc002	23-10-2007	Arreglado reproduccion de musica al finalizar las cuñas.
+  				Arreglado segmentation fault al procesar base musical.
+				Arreglado generacion de playlist
+				Cambiada la ruta de los binarios HiloIP
+
+  4.0-rc003	24-10-2007	Cuando la aplicacion configura la caja con DHCP y obtiene un timeout tira la conexion eth0 para que al comprobar la
+  				       conexion no falle.
+  				Corregido seg. fault causado por no tener espacio suficiente en algunos vectores y arrays de la funcion networkMenuConfig
+				Corregida la lectura de los eventos de los botones cuando hay que escribir la mascara de red
+
+  4.0-rc004	25-10-2007	Solucionado el problema de descarga de contenidos cuando la caja no tiene ninguna cancion en el disco duro.
+
+  4.0-rc005	29-10-2007	Ahora se lee correctamente el DNS secundario cuando se configura la caja mediante RTB y DNS manual
+  				Creacion de un enlace simbolico desde /var/resolv.con en vez de desde /etc/resolv.conf con DNS manual
+
+  4.0-rc006	30-10-2007	Arreglada comprobacion de pertenencia de de ip del stb y el gw para Yuxing
+
+  4.0-rc007	02-11-2007	Ahora el id de la cancion se almacena en la estructura inMemory para no tener que usar cancionActual en decodificar.
+  				Cuando se manda la trama UDP en decodificar, se lee la id de la cancion de la estructura inMemory
+
+  4.0-rc008	05-11-2007	No procesa ninguna cancion de un canal cuyo identificador contiene algun caracter que no es digito.
+  				Reproducción en estéreo
+				Al descargar ficheros primero los almacena con extension .NEW y al completarse su descarga le asigna la extension .mp3
+				Terminado modulo de escucha de comandos UDP.
+
+  4.0-rc009	06-11-2007	No procesa canales cuyo identificador es mayor que 6 caracteres.
+  				Segmentation fault en el garbageCollector
+				Busqueda del punto del montaje de los dispositivos USB
+				Descarga de actualizaciones SW para yuxing: ficheros HiloIPYX
+				Revision de la lectura/escritura del disco durante reproduccion
+	
+  4.0-rc010	09-11-2007	No procesa canales cuyo identificador es mayor que 6 valores numéricos.
+
+  4.0-rc011	09-11-2007	Corregido problema de descarga de las cuñas introducido en una modificacion para la release 008 (lo del .NEW).
+
+  4.0-rc012	12-11-2007	Arreglado problema de bloqueo en la descarga del .COR en Netgem.
+				Arreglada eliminación de publicidad en Netgem.
+				Arreglada actualización local de contenidos y software en Yuxing.
+
+  4.0-rc013	15-11-2007	Arreglado problema de descarga de contenidos por canales.
+				Arreglado problema del comando DELETE.
+
+  4.0-rc014	20-11-2007	Cambios para no copiar el .NEW a su nombre definitivo sin asegurar antes que no se esta cargando en memoria.
+				Arreglados los problemas cuando se manda CONECTATE.
+				Arreglados los problemas del STOP.
+				Arreglado problema del .COR de Netgem.
+				Arreglado problema cambios de IP.
+
+  4.0-rc015	21-11-2007	Arreglado sincronismo reproduccion MP3 y actualizacion local.
+
+  4.0-rc016	21-11-2007	Arreglado problema del STOP al apagar la máquina de Yuxing.
+				Arreglado problema actualización local.
+
+  4.0-rc017	22-11-2007	Arreglado problema del STOP al apagar la máquina de Yuxing.
+                                Arreglado PURGAR
+                                Arreglado CANAL (todas las cocas) 
+
+  4.0-rc018	23-11-2007	Arreglado problema reproducción de cuñas en Yuxing.
+				Modificado tiempo de purgar disco a 900 segundos.
+				Arreglado niveles de escritura de logs.
+
+  4.0-rc019     23-11-2007      Cambio de canal remoto cuando la caja de Netgem se encuentra en modo Stand-By
+  
+  4.0-rc020     23-11-2007      Arreglada reproducción de cuñas.
+
+  4.0-rc021     23-11-2007      Arreglada reproducción de cuñas con parada de disco.
+
+  4.1		29-01-2008	Arreglado registro correcto infinito
+  				Compilado con la versión 1.2.297
+				Si no hay INI, no se completa el proceso de registro
+
+  4.2		04-02-2008      Yuxing - Al desregistrar la caja y volverla a registrar, no se escuchaba audio y era necesario reiniciar la caja.
+  				Yuxing - Solucionado bucle infinito cuando se espera al final de la musica tras descargar un nuevo COR.
+				Yuxing - Al actualizar el COR en una caja que antes tenia un COR sin canales validos la caja no reproducia audio.
+
+  4.4		13-02-2008	Evita el desbordamiento de un vector en la funcion de descarga de contenidos incompletos
+  				Lanza una sola vez el demonio DHCP
+				Salida de trazas para el estado de la memoria
+				Reboot de la caja cuando no libera memoria
+
+  4.7 		25-02-2008	Memory leaks corregidos, MP3 y publicidad
+  				Limpieza de metadatos cuando se actualiza un COR
+				Eliminar procesos DHCP durante el arranque del programa.
+				No reproducción de cuñas durante la pausa.
+
+  5.5		23-02-2009	Última versión disponible a partir del equipo de desarrollo
+				anterior. Enviada por Javier Chico.
+
+  5.70		29-05-2009	Nueva versión disponible a partir del nuevo equipo de desarrollo.
+				Muestra nombre de canal en display si existe este en el COR.
+				Nueva orden UDP parareproducir cuñas instantáneamente.
+				Control de RTB máximo 59 minutos, conexión entre la 1 y las 8:59.
+				Tiempo máximo de conexión forzada en RTB 5 minutos, configurable desde COR.
+				Arreglado tamaño de la trama UDP para la MAC.
+				Arreglado caracter = en tamaño de disco de la trama UDP INFO.
+				Arreglo purgado de disco provisionalmente para que no se bloquen las cajas.
+				El purgado no llega al 91%.
+				Cambiado orden de descarga de archivos, publicidad antes de ficheros incompletos.
+				Arreglada reproducción de cuñas publicitarias, programación correcta.
+				Nuevo fichero de log para conexiones y descargas.
+				Cambio de mensaje de inicio HMIP V5.70.
+				Cambio de la hora en pantalla y cógigo de canal 15:30 000001.
+				Descarga cuñas publicitarias antes de que se termine de procesar el COR.
+				Elimina ficheros incompletos si el hay un nuevo COR.
+  				

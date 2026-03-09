@@ -1,0 +1,23 @@
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/etc.ppp
+END
+chap-secrets
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/etc.ppp/chap-secrets
+END
+pap-secrets
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/etc.ppp/pap-secrets
+END
+options
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/etc.ppp/options
+END

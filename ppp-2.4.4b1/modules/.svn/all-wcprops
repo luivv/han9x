@@ -1,0 +1,53 @@
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/modules
+END
+ppp.c
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/modules/ppp.c
+END
+ppp_mod.h
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/modules/ppp_mod.h
+END
+bsd-comp.c
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/modules/bsd-comp.c
+END
+deflate.c
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/modules/deflate.c
+END
+ppp_ahdlc.c
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/modules/ppp_ahdlc.c
+END
+vjcompress.c
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/modules/vjcompress.c
+END
+if_ppp.c
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/modules/if_ppp.c
+END
+ppp_comp.c
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/modules/ppp_comp.c
+END

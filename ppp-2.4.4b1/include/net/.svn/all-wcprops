@@ -1,0 +1,41 @@
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/include/net
+END
+slcompress.h
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/include/net/slcompress.h
+END
+ppp-comp.h
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/include/net/ppp-comp.h
+END
+vjcompress.h
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/include/net/vjcompress.h
+END
+if_ppp.h
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/include/net/if_ppp.h
+END
+ppp_defs.h
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/include/net/ppp_defs.h
+END
+pppio.h
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/include/net/pppio.h
+END

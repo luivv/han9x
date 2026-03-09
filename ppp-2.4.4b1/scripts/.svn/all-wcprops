@@ -1,0 +1,143 @@
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/scripts
+END
+ipv6-up.sample
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/scripts/ipv6-up.sample
+END
+redialer
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/scripts/redialer
+END
+poff
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/scripts/poff
+END
+pon.1
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/scripts/pon.1
+END
+pon
+K 25
+svn:wc:ra_dav:version-url
+V 51
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/scripts/pon
+END
+callback
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/scripts/callback
+END
+autopppd
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/scripts/autopppd
+END
+ip-down.local.add
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/scripts/ip-down.local.add
+END
+readme
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/scripts/readme
+END
+secure-card
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/scripts/secure-card
+END
+options-rsh-loc
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/scripts/options-rsh-loc
+END
+plog
+K 25
+svn:wc:ra_dav:version-url
+V 52
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/scripts/plog
+END
+options-ssh-loc
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/scripts/options-ssh-loc
+END
+ppp-on-rsh
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/scripts/ppp-on-rsh
+END
+ppp-on-ssh
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/scripts/ppp-on-ssh
+END
+options-rsh-rem
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/scripts/options-rsh-rem
+END
+options-ssh-rem
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/scripts/options-ssh-rem
+END
+ppp-off
+K 25
+svn:wc:ra_dav:version-url
+V 55
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/scripts/ppp-off
+END
+ppp-on-dialer
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/scripts/ppp-on-dialer
+END
+ipv6-down.sample
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/scripts/ipv6-down.sample
+END
+chat-callback
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/scripts/chat-callback
+END
+ppp-on
+K 25
+svn:wc:ra_dav:version-url
+V 54
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/scripts/ppp-on
+END
+ip-up.local.add
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/scripts/ip-up.local.add
+END

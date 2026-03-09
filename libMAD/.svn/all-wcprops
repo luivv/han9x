@@ -1,0 +1,185 @@
+K 25
+svn:wc:ra_dav:version-url
+V 34
+/svn/!svn/ver/22/trunk/5.99/libMAD
+END
+frame.h
+K 25
+svn:wc:ra_dav:version-url
+V 42
+/svn/!svn/ver/22/trunk/5.99/libMAD/frame.h
+END
+fixed.c
+K 25
+svn:wc:ra_dav:version-url
+V 42
+/svn/!svn/ver/22/trunk/5.99/libMAD/fixed.c
+END
+layer3.c
+K 25
+svn:wc:ra_dav:version-url
+V 43
+/svn/!svn/ver/22/trunk/5.99/libMAD/layer3.c
+END
+qc_table.dat
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/22/trunk/5.99/libMAD/qc_table.dat
+END
+stream.h
+K 25
+svn:wc:ra_dav:version-url
+V 43
+/svn/!svn/ver/22/trunk/5.99/libMAD/stream.h
+END
+fixed.h
+K 25
+svn:wc:ra_dav:version-url
+V 42
+/svn/!svn/ver/22/trunk/5.99/libMAD/fixed.h
+END
+layer3.h
+K 25
+svn:wc:ra_dav:version-url
+V 43
+/svn/!svn/ver/22/trunk/5.99/libMAD/layer3.h
+END
+global.h
+K 25
+svn:wc:ra_dav:version-url
+V 43
+/svn/!svn/ver/22/trunk/5.99/libMAD/global.h
+END
+decoder.c
+K 25
+svn:wc:ra_dav:version-url
+V 44
+/svn/!svn/ver/22/trunk/5.99/libMAD/decoder.c
+END
+sf_table.dat
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/22/trunk/5.99/libMAD/sf_table.dat
+END
+synth.c
+K 25
+svn:wc:ra_dav:version-url
+V 42
+/svn/!svn/ver/22/trunk/5.99/libMAD/synth.c
+END
+mad.h
+K 25
+svn:wc:ra_dav:version-url
+V 40
+/svn/!svn/ver/22/trunk/5.99/libMAD/mad.h
+END
+imdct_s.dat
+K 25
+svn:wc:ra_dav:version-url
+V 46
+/svn/!svn/ver/22/trunk/5.99/libMAD/imdct_s.dat
+END
+D.dat
+K 25
+svn:wc:ra_dav:version-url
+V 40
+/svn/!svn/ver/22/trunk/5.99/libMAD/D.dat
+END
+decoder.h
+K 25
+svn:wc:ra_dav:version-url
+V 44
+/svn/!svn/ver/22/trunk/5.99/libMAD/decoder.h
+END
+config.h
+K 25
+svn:wc:ra_dav:version-url
+V 43
+/svn/!svn/ver/22/trunk/5.99/libMAD/config.h
+END
+synth.h
+K 25
+svn:wc:ra_dav:version-url
+V 42
+/svn/!svn/ver/22/trunk/5.99/libMAD/synth.h
+END
+bit.c
+K 25
+svn:wc:ra_dav:version-url
+V 40
+/svn/!svn/ver/22/trunk/5.99/libMAD/bit.c
+END
+layer12.c
+K 25
+svn:wc:ra_dav:version-url
+V 44
+/svn/!svn/ver/22/trunk/5.99/libMAD/layer12.c
+END
+rq_table.dat
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/22/trunk/5.99/libMAD/rq_table.dat
+END
+timer.c
+K 25
+svn:wc:ra_dav:version-url
+V 42
+/svn/!svn/ver/22/trunk/5.99/libMAD/timer.c
+END
+bit.h
+K 25
+svn:wc:ra_dav:version-url
+V 40
+/svn/!svn/ver/22/trunk/5.99/libMAD/bit.h
+END
+layer12.h
+K 25
+svn:wc:ra_dav:version-url
+V 44
+/svn/!svn/ver/22/trunk/5.99/libMAD/layer12.h
+END
+huffman.c
+K 25
+svn:wc:ra_dav:version-url
+V 44
+/svn/!svn/ver/22/trunk/5.99/libMAD/huffman.c
+END
+timer.h
+K 25
+svn:wc:ra_dav:version-url
+V 42
+/svn/!svn/ver/22/trunk/5.99/libMAD/timer.h
+END
+version.c
+K 25
+svn:wc:ra_dav:version-url
+V 44
+/svn/!svn/ver/22/trunk/5.99/libMAD/version.c
+END
+huffman.h
+K 25
+svn:wc:ra_dav:version-url
+V 44
+/svn/!svn/ver/22/trunk/5.99/libMAD/huffman.h
+END
+frame.c
+K 25
+svn:wc:ra_dav:version-url
+V 42
+/svn/!svn/ver/22/trunk/5.99/libMAD/frame.c
+END
+version.h
+K 25
+svn:wc:ra_dav:version-url
+V 44
+/svn/!svn/ver/22/trunk/5.99/libMAD/version.h
+END
+stream.c
+K 25
+svn:wc:ra_dav:version-url
+V 43
+/svn/!svn/ver/22/trunk/5.99/libMAD/stream.c
+END

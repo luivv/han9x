@@ -1,0 +1,21 @@
+#####################################################################################
+# Dani Mori (dvmc)
+# Se compila y ejecuta en deshilo
+#
+# Makefile para la construcción de un programa que envía mensajes UDP
+# para testear la recepción en la Caja de HiloIP.
+#####################################################################################
+
+# Objetivo del Makefile, ejecutable
+all : sendUDP
+
+# Ficheros objeto.
+OBJETOS=\
+	sendUDP.o
+
+# Establecemos una dependencia, la librería depende de los ficheros objeto.
+#sendUDP : sendUDP($(OBJETOS))
+
+#Limpieza
+clean:
+	-rm -f sendUDP.o sendUDP

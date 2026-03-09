@@ -1,0 +1,113 @@
+K 25
+svn:wc:ra_dav:version-url
+V 47
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/solaris
+END
+Makedefs
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/solaris/Makedefs
+END
+ppp_mod.c
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/solaris/ppp_mod.c
+END
+ppp.c
+K 25
+svn:wc:ra_dav:version-url
+V 53
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/solaris/ppp.c
+END
+Makefile.sol2-64
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/solaris/Makefile.sol2-64
+END
+ppp.conf
+K 25
+svn:wc:ra_dav:version-url
+V 56
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/solaris/ppp.conf
+END
+ppp_mod.h
+K 25
+svn:wc:ra_dav:version-url
+V 57
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/solaris/ppp_mod.h
+END
+Makefile.sol2gcc-64x
+K 25
+svn:wc:ra_dav:version-url
+V 68
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/solaris/Makefile.sol2gcc-64x
+END
+Makefile.sol2
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/solaris/Makefile.sol2
+END
+ppp_comp_mod.c
+K 25
+svn:wc:ra_dav:version-url
+V 62
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/solaris/ppp_comp_mod.c
+END
+Makedefs.sol2
+K 25
+svn:wc:ra_dav:version-url
+V 61
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/solaris/Makedefs.sol2
+END
+ppp_comp.c
+K 25
+svn:wc:ra_dav:version-url
+V 58
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/solaris/ppp_comp.c
+END
+Makefile.sol2gcc-64
+K 25
+svn:wc:ra_dav:version-url
+V 67
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/solaris/Makefile.sol2gcc-64
+END
+Makefile.sol2gcc
+K 25
+svn:wc:ra_dav:version-url
+V 64
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/solaris/Makefile.sol2gcc
+END
+ppp_ahdlc_mod.c
+K 25
+svn:wc:ra_dav:version-url
+V 63
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/solaris/ppp_ahdlc_mod.c
+END
+Makefile.sol2-64x
+K 25
+svn:wc:ra_dav:version-url
+V 65
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/solaris/Makefile.sol2-64x
+END
+Makedefs.gcc
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/solaris/Makedefs.gcc
+END
+ppp_ahdlc.c
+K 25
+svn:wc:ra_dav:version-url
+V 59
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/solaris/ppp_ahdlc.c
+END
+Makefile.top
+K 25
+svn:wc:ra_dav:version-url
+V 60
+/svn/!svn/ver/22/trunk/5.99/ppp-2.4.4b1/solaris/Makefile.top
+END

@@ -1,0 +1,4 @@
+#Fichero de configuracion del programa de envio de mensajes UDP #332652
+BOX_IP=10.95.98.74;
+PORT=6776;
+RECIPIENT_ID=329962;
